@@ -23,9 +23,9 @@ git add .
 # Fazer commit
 git commit -m "Initial commit: Add legal documentation"
 
-# Conectar ao GitHub (SUBSTITUA SEU_USUARIO pelo seu usuário do GitHub)
+# Conectar ao GitHub (SUBSTITUA Hanksx pelo seu usuário do GitHub)
 git branch -M main
-git remote add origin https://github.com/SEU_USUARIO/metagrana-docs.git
+git remote add origin https://github.com/Hanksx/metagrana-docs.git
 
 # Enviar para GitHub
 git push -u origin main
@@ -35,7 +35,7 @@ git push -u origin main
 
 ## Passo 3: Ativar GitHub Pages
 
-1. Vá no seu repositório: `https://github.com/SEU_USUARIO/metagrana-docs`
+1. Vá no seu repositório: `https://github.com/Hanksx/metagrana-docs`
 2. Clique em **"Settings"** (⚙️)
 3. No menu lateral esquerdo, clique em **"Pages"**
 4. Em **"Source"**, configure:
@@ -49,10 +49,10 @@ git push -u origin main
 Após alguns minutos, seus documentos estarão em:
 
 ```
-https://SEU_USUARIO.github.io/metagrana-docs/
-https://SEU_USUARIO.github.io/metagrana-docs/privacy.html
-https://SEU_USUARIO.github.io/metagrana-docs/terms.html
-https://SEU_USUARIO.github.io/metagrana-docs/support.html
+https://Hanksx.github.io/metagrana-docs/
+https://Hanksx.github.io/metagrana-docs/privacy.html
+https://Hanksx.github.io/metagrana-docs/terms.html
+https://Hanksx.github.io/metagrana-docs/support.html
 ```
 
 ## Passo 5: Usar no Google Play Console
@@ -61,21 +61,21 @@ Ao criar o app no Google Play Console, use estas URLs:
 
 **Política de Privacidade:**
 ```
-https://SEU_USUARIO.github.io/metagrana-docs/privacy.html
+https://Hanksx.github.io/metagrana-docs/privacy.html
 ```
 
 **Termos de Uso (opcional):**
 ```
-https://SEU_USUARIO.github.io/metagrana-docs/terms.html
+https://Hanksx.github.io/metagrana-docs/terms.html
 ```
 
 ## ✅ Checklist
 
 Antes de publicar, verifique:
 
-- [ ] Substituiu `[SEU_EMAIL_AQUI]` pelo seu email real em todos os arquivos
-- [ ] Substituiu `[SEU_WEBSITE_AQUI]` pelo seu site (ou removeu)
-- [ ] Substituiu `SEU_USUARIO` pelo seu usuário do GitHub
+- [ ] Substituiu `nil.std025@gmail.com` pelo seu email real em todos os arquivos
+- [ ] Substituiu `https://github.com/Hanksx/metagrana-docs` pelo seu site (ou removeu)
+- [ ] Substituiu `Hanksx` pelo seu usuário do GitHub
 - [ ] Testou as URLs após publicar
 - [ ] URLs funcionam no navegador
 
